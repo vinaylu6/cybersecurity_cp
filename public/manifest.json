@@ -1,0 +1,32 @@
+{
+  "id": "/",
+  "name": "Cyber Shield — Detect. Educate. Protect.",
+  "short_name": "Cyber Shield",
+  "description": "Cybersecurity awareness and threat detection toolkit for students, senior citizens, and banking customers.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "theme_color": "#0B1120",
+  "background_color": "#0B1120",
+  "icons": [
+    {
+      "src": "/pwa-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa-maskable-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

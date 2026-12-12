@@ -1,0 +1,6 @@
+{
+  "name": "Cyber Shield — Detect. Educate. Protect.",
+  "description": "A cybersecurity awareness web application for students, senior citizens, and banking customers featuring phishing URL analysis, Digital Arrest scam training, Android permission auditing, a 6-domain quiz with certificate generator, and threat reporting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
